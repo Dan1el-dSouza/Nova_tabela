@@ -1,0 +1,68 @@
+table {
+    height: 100vh;
+    width: 100%;
+}
+.elemento{
+    border: solid;
+    width: 5%;
+    height: 5vh;
+    transition: 0.2s ease;
+    border-radius: 0.3vh;
+
+}
+.titulo{
+    text-align: center;
+    padding: 0;
+}
+
+.nmetais{
+    background-color: rgb(103, 192, 103);
+}
+
+h2{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+.mAlcalinos{
+    background-color: rgb(221, 157, 37);
+}
+.maTerroso{
+    background-color: rgb(238, 238, 34);
+}
+.semiMetal{
+    background-color: rgb(23, 83, 153);
+}
+.gasesNobres{
+    background-color: rgb(1, 170, 226);
+}
+.Halogenio{
+    background-color: rgb(107, 198, 228);
+}
+.outrosMetais{
+    background-color: gray;
+}
+.mdtransição{
+    background-color: lightcoral;
+}
+.lantanideos{
+    background-color: rgb(96, 96, 228);
+}
+.actinidios{
+    background-color: pink;
+}
+.elemento:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 18px rgb(0, 0, 0);
+}
+.imagem{
+    border-radius: 0.3vh;
+    width: 5%;
+    height: 6vh;
+}
+.texto{
+    font-size: 18px;
+    text-align: center;
+}
+
